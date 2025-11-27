@@ -23,7 +23,7 @@ function HeroSection() {
       <div className="grid grid-cols-1 items-start lg:grid-cols-2 lg:gap-12 gap-y-8">
         <div className="order-2 lg:order-1 flex flex-col items-start justify-center p-2 pb-20 md:pb-10 lg:pt-10">
           <h1 className="text-3xl font-bold leading-10 text-white md:font-extrabold lg:text-[2.6rem] lg:leading-[3.5rem]">
-            Deepak Mittal <br />
+            Anurag Parmar <br />
             {/* This is {' '} */}
             {/* <span className=" text-pink-500">{personalData.name}</span>
             {` , I'm a Professional `}
@@ -124,7 +124,7 @@ function HeroSection() {
               <div className="ml-4 lg:ml-8">
                 <span className="mr-2 text-white">name:</span>
                 <span className="text-gray-400">{`'`}</span>
-                <span className="text-amber-300">Deepak Mittal</span>
+                <span className="text-amber-300">Anurag Parmar</span>
                 <span className="text-gray-400">{`',`}</span>
               </div>
 
@@ -133,8 +133,7 @@ function HeroSection() {
                 <span className="mr-2 text-white">skills:</span>
                 <span className="text-gray-400">[</span>
                 <span className="text-amber-300">
-                  React, NextJS, Redux, Express, NestJS, MySql, MongoDB, Docker,
-                  Ionic, React Native
+                  React, NextJS, Redux, Express, NestJS, MySql, MongoDB,
                 </span>
                 <span className="text-gray-400">],</span>
               </div>

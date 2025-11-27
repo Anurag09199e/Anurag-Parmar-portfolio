@@ -6,9 +6,9 @@ export const experiences = [
     duration: "(Jan 2022 - Dec 2022)"
   },
   {
-    id: 2,
-    title: "FullStack Developer",
-    company: "Codeprism Software Pvt. Ltd.",
-    duration: "(Jan 2023 - Present)"
+    id: 1,
+    title: 'Digtal Maintenance Excutive',
+    company: "Flight Singh Holidays pvt ltd.",
+    duration: "(aug 25 - Present)"
   },
 ]
